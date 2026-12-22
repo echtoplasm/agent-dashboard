@@ -22,8 +22,8 @@
     "@types/express": "^5.0.6",
     "@types/pg": "^8.23.1",
     "@types/supertest": "^7.2.1",
-    "supertest": "^7.3.1",
-    "tsx": "^4.23.15"
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.16"
   },
   "dependencies": {
     "@agent-dashboard/shared": "*",
